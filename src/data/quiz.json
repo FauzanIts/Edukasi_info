@@ -1,0 +1,84 @@
+{
+  "quizzes": [
+    {
+      "id": "nutrition-basics",
+      "title": "Dasar-Dasar Gizi Balita",
+      "description": "Tes pengetahuan Anda tentang gizi dasar untuk balita",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "multiple-choice",
+          "question": "Berapa jumlah kalori yang dibutuhkan balita usia 1-3 tahun per hari?",
+          "options": [
+            "800-1000 kalori",
+            "1000-1400 kalori",
+            "1400-1800 kalori",
+            "1800-2200 kalori"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Balita usia 1-3 tahun membutuhkan sekitar 1000-1400 kalori per hari untuk pertumbuhan yang optimal."
+        },
+        {
+          "id": "q2",
+          "type": "multiple-choice",
+          "question": "Manakah yang termasuk zat gizi makro?",
+          "options": [
+            "Vitamin A, Vitamin C",
+            "Zat Besi, Kalsium",
+            "Karbohidrat, Protein, Lemak",
+            "Serat, Air"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Zat gizi makro adalah nutrisi yang dibutuhkan dalam jumlah besar, yaitu karbohidrat, protein, dan lemak."
+        },
+        {
+          "id": "q3",
+          "type": "drag-drop",
+          "question": "Seret makanan ke kategori gizi yang tepat:",
+          "items": ["Telur", "Nasi", "Bayam", "Susu"],
+          "categories": ["Protein", "Karbohidrat", "Vitamin", "Kalsium"],
+          "correctPairs": {
+            "Telur": "Protein",
+            "Nasi": "Karbohidrat",
+            "Bayam": "Vitamin",
+            "Susu": "Kalsium"
+          },
+          "explanation": "Telur kaya protein, nasi sumber karbohidrat, bayam mengandung vitamin, dan susu sumber kalsium."
+        }
+      ]
+    },
+    {
+      "id": "malnutrition-prevention",
+      "title": "Pencegahan Malnutrisi",
+      "description": "Tes pengetahuan tentang pencegahan wasting dan malnutrisi",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "multiple-choice",
+          "question": "Apa definisi wasting pada balita?",
+          "options": [
+            "Berat badan rendah untuk usia",
+            "Tinggi badan rendah untuk usia",
+            "Berat badan rendah untuk tinggi badan",
+            "Berat badan normal tetapi kurus"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Wasting adalah kondisi berat badan rendah untuk tinggi badan, menunjukkan malnutrisi akut."
+        },
+        {
+          "id": "q2",
+          "type": "multiple-choice",
+          "question": "Berapa frekuensi makan yang direkomendasikan untuk balita?",
+          "options": [
+            "2 kali sehari",
+            "3 kali sehari",
+            "4-6 kali sehari",
+            "6-8 kali sehari"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Balita disarankan makan 4-6 kali sehari (3 makan utama + 2-3 camilan) untuk memenuhi kebutuhan gizinya."
+        }
+      ]
+    }
+  ]
+}

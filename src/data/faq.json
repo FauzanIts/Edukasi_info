@@ -1,0 +1,68 @@
+{
+  "faqs": [
+    {
+      "id": "general",
+      "category": "Umum",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Apa itu gizi seimbang untuk balita?",
+          "answer": "Gizi seimbang untuk balita adalah asupan makanan yang mengandung semua zat gizi esensial dalam jumlah dan proporsi yang tepat sesuai kebutuhan pertumbuhan dan perkembangan anak. Ini mencakup karbohidrat, protein, lemak, vitamin, dan mineral."
+        },
+        {
+          "id": "q2",
+          "question": "Mengapa gizi penting untuk balita?",
+          "answer": "Gizi penting untuk balita karena masa ini adalah periode emas pertumbuhan otak dan tubuh. Gizi yang baik mendukung perkembangan kognitif, sistem imun yang kuat, pertumbuhan fisik optimal, dan mencegah stunting serta penyakit lainnya."
+        }
+      ]
+    },
+    {
+      "id": "wasting-malnutrition",
+      "category": "Wasting & Malnutrisi",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Apa perbedaan antara wasting dan stunting?",
+          "answer": "Wasting adalah kondisi berat badan rendah untuk tinggi badan (malnutrisi akut), sedangkan stunting adalah tinggi badan rendah untuk usia (malnutrisi kronis). Wasting terjadi karena kekurangan gizi jangka pendek, sementara stunting akibat kekurangan gizi jangka panjang."
+        },
+        {
+          "id": "q2",
+          "question": "Bagaimana cara mendeteksi wasting pada balita?",
+          "answer": "Wasting dapat dideteksi dengan mengukur berat badan dan tinggi badan, kemudian menghitung indeks BB/TB. Jika hasilnya di bawah -2 SD standar WHO, anak dikategorikan wasting. Pemeriksaan rutin di posyandu atau puskesmas sangat penting."
+        }
+      ]
+    },
+    {
+      "id": "nutrition",
+      "category": "Nutrisi",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Apa saja makanan yang harus dihindari untuk balita?",
+          "answer": "Makanan yang sebaiknya dihindari atau dibatasi untuk balita antara lain: makanan manis berlebihan, makanan cepat saji, minuman bersoda, makanan dengan banyak pengawet, dan makanan yang terlalu asin atau pedas."
+        },
+        {
+          "id": "q2",
+          "question": "Bagaimana cara mengatasi anak yang susah makan?",
+          "answer": "Untuk mengatasi anak susah makan: buat suasana makan menyenangkan, berikan contoh dengan makan bersama, variasikan menu dan penyajian, jangan paksa, batasi camilan sebelum makan utama, dan konsultasikan dengan dokter jika masalah berlanjut."
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "category": "Layanan Kesehatan",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Kapan harus membawa balita ke puskesmas?",
+          "answer": "Bawa balita ke puskesmas untuk: imunisasi rutin, pemeriksaan pertumbuhan bulanan, saat sakit (demam, diare, batuk lebih dari 3 hari), jika nafsu makan menurun drastis, atau jika ada tanda-tanda malnutrisi seperti berat badan tidak naik dalam 2 bulan."
+        },
+        {
+          "id": "q2",
+          "question": "Apa saja layanan yang tersedia di Puskesmas Tinggede?",
+          "answer": "Puskesmas Tinggede menyediakan layanan: pemeriksaan kesehatan balita, imunisasi, konsultasi gizi, penimbangan bulanan, penyuluhan kesehatan ibu dan anak, pengobatan penyakit umum, dan rujukan ke fasilitas kesehatan lanjutan jika diperlukan."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "menuPlans": [
+    {
+      "id": "budget-friendly",
+      "name": "Anggaran Terbatas",
+      "description": "Menu seimbang dengan bahan terjangkau",
+      "budgetRange": "Rp 20.000 - 30.000/hari",
+      "meals": [
+        {
+          "day": 1,
+          "breakfast": {
+            "name": "Bubur Ayam Kampung",
+            "ingredients": ["Beras", "Daging ayam kampung", "Wortel", "Daun bawang"],
+            "nutrition": { "calories": 320, "protein": 18, "carbs": 45, "fat": 8 },
+            "cost": 8000
+          },
+          "lunch": {
+            "name": "Nasi Merah dengan Tahu dan Tempe",
+            "ingredients": ["Nasi merah", "Tahu goreng", "Tempe bacem", "Sayur hijau"],
+            "nutrition": { "calories": 450, "protein": 22, "carbs": 65, "fat": 12 },
+            "cost": 12000
+          },
+          "dinner": {
+            "name": "Sup Ikan Kakap",
+            "ingredients": ["Ikan kakap", "Kentang", "Wortel", "Tomat"],
+            "nutrition": { "calories": 380, "protein": 25, "carbs": 35, "fat": 10 },
+            "cost": 10000
+          }
+        },
+        {
+          "day": 2,
+          "breakfast": {
+            "name": "Oatmeal dengan Pisang",
+            "ingredients": ["Oatmeal", "Pisang", "Susu", "Madu"],
+            "nutrition": { "calories": 280, "protein": 12, "carbs": 50, "fat": 6 },
+            "cost": 6000
+          },
+          "lunch": {
+            "name": "Nasi dengan Ayam Suwir",
+            "ingredients": ["Nasi putih", "Ayam suwir", "Lalapan", "Sambal"],
+            "nutrition": { "calories": 520, "protein": 28, "carbs": 70, "fat": 15 },
+            "cost": 15000
+          },
+          "dinner": {
+            "name": "Sayur Bayam dengan Telur",
+            "ingredients": ["Bayam", "Telur rebus", "Tahu", "Tempe"],
+            "nutrition": { "calories": 350, "protein": 20, "carbs": 40, "fat": 12 },
+            "cost": 8000
+          }
+        },
+        {
+          "day": 3,
+          "breakfast": {
+            "name": "Bubur Kacang Hijau",
+            "ingredients": ["Kacang hijau", "Santan", "Gula merah", "Jahe"],
+            "nutrition": { "calories": 300, "protein": 15, "carbs": 55, "fat": 8 },
+            "cost": 5000
+          },
+          "lunch": {
+            "name": "Nasi Goreng Sayuran",
+            "ingredients": ["Nasi", "Wortel", "Kol", "Telur", "Tahu"],
+            "nutrition": { "calories": 480, "protein": 18, "carbs": 65, "fat": 16 },
+            "cost": 10000
+          },
+          "dinner": {
+            "name": "Ikan Lele Bakar",
+            "ingredients": ["Ikan lele", "Lalapan", "Sambal", "Nasi"],
+            "nutrition": { "calories": 420, "protein": 25, "carbs": 45, "fat": 14 },
+            "cost": 12000
+          }
+        },
+        {
+          "day": 4,
+          "breakfast": {
+            "name": "Telur Dadar dengan Sayur",
+            "ingredients": ["Telur", "Bayam", "Wortel", "Tomat"],
+            "nutrition": { "calories": 250, "protein": 16, "carbs": 20, "fat": 12 },
+            "cost": 7000
+          },
+          "lunch": {
+            "name": "Soto Ayam",
+            "ingredients": ["Ayam", "Mie soun", "Tauge", "Telur", "Kubis"],
+            "nutrition": { "calories": 450, "protein": 24, "carbs": 50, "fat": 18 },
+            "cost": 13000
+          },
+          "dinner": {
+            "name": "Tumis Kangkung dengan Tahu",
+            "ingredients": ["Kangkung", "Tahu", "Tempe", "Bawang putih"],
+            "nutrition": { "calories": 320, "protein": 18, "carbs": 35, "fat": 12 },
+            "cost": 9000
+          }
+        },
+        {
+          "day": 5,
+          "breakfast": {
+            "name": "Nasi Uduk",
+            "ingredients": ["Nasi", "Teri", "Timun", "Telur"],
+            "nutrition": { "calories": 350, "protein": 16, "carbs": 55, "fat": 10 },
+            "cost": 8000
+          },
+          "lunch": {
+            "name": "Gado-gado",
+            "ingredients": ["Sayuran", "Tahu", "Telur", "Bumbu kacang"],
+            "nutrition": { "calories": 400, "protein": 20, "carbs": 45, "fat": 18 },
+            "cost": 12000
+          },
+          "dinner": {
+            "name": "Sup Bening Sayuran",
+            "ingredients": ["Labu siam", "Wortel", "Kacang panjang", "Tempe"],
+            "nutrition": { "calories": 280, "protein": 14, "carbs": 40, "fat": 8 },
+            "cost": 7000
+          }
+        },
+        {
+          "day": 6,
+          "breakfast": {
+            "name": "Mie Goreng Sayur",
+            "ingredients": ["Mie", "Kol", "Wortel", "Telur", "Sawi"],
+            "nutrition": { "calories": 380, "protein": 18, "carbs": 55, "fat": 12 },
+            "cost": 9000
+          },
+          "lunch": {
+            "name": "Ayam Bakar dengan Lalapan",
+            "ingredients": ["Ayam", "Nasi", "Sambal", "Lalapan"],
+            "nutrition": { "calories": 520, "protein": 30, "carbs": 60, "fat": 16 },
+            "cost": 16000
+          },
+          "dinner": {
+            "name": "Cap Cay Goreng",
+            "ingredients": ["Bakso", "Sawi", "Wortel", "Kol", "Telur"],
+            "nutrition": { "calories": 420, "protein": 22, "carbs": 45, "fat": 16 },
+            "cost": 11000
+          }
+        },
+        {
+          "day": 7,
+          "breakfast": {
+            "name": "Lontong Sayur",
+            "ingredients": ["Lontong", "Sayur labu", "Telur", "Santan"],
+            "nutrition": { "calories": 320, "protein": 14, "carbs": 50, "fat": 10 },
+            "cost": 8000
+          },
+          "lunch": {
+            "name": "Rawon Daging",
+            "ingredients": ["Daging sapi", "Kluwak", "Tauge", "Telur asin"],
+            "nutrition": { "calories": 580, "protein": 32, "carbs": 65, "fat": 20 },
+            "cost": 20000
+          },
+          "dinner": {
+            "name": "Pepes Ikan Mas",
+            "ingredients": ["Ikan mas", "Kemangi", "Tomat", "Cabai"],
+            "nutrition": { "calories": 360, "protein": 28, "carbs": 30, "fat": 14 },
+            "cost": 13000
+          }
+        }
+      ]
+    },
+    {
+      "id": "balanced-nutrition",
+      "name": "Gizi Seimbang",
+      "description": "Menu lengkap dengan nutrisi optimal",
+      "budgetRange": "Rp 35.000 - 50.000/hari",
+      "meals": [
+        {
+          "day": 1,
+          "breakfast": {
+            "name": "Roti Gandum dengan Telur",
+            "ingredients": ["Roti gandum", "Telur mata sapi", "Alpukat", "Susu"],
+            "nutrition": { "calories": 380, "protein": 20, "carbs": 45, "fat": 15 },
+            "cost": 12000
+          },
+          "lunch": {
+            "name": "Nasi dengan Salmon Panggang",
+            "ingredients": ["Nasi merah", "Salmon panggang", "Brokoli", "Wortel"],
+            "nutrition": { "calories": 580, "protein": 35, "carbs": 60, "fat": 20 },
+            "cost": 25000
+          },
+          "dinner": {
+            "name": "Sop Ayam dengan Jamur",
+            "ingredients": ["Ayam", "Jamur", "Wortel", "Kentang"],
+            "nutrition": { "calories": 420, "protein": 28, "carbs": 45, "fat": 12 },
+            "cost": 15000
+          }
+        },
+        {
+          "day": 2,
+          "breakfast": {
+            "name": "Smoothie Bowl dengan Buah",
+            "ingredients": ["Yogurt", "Strawberry", "Blueberry", "Granola"],
+            "nutrition": { "calories": 320, "protein": 15, "carbs": 50, "fat": 10 },
+            "cost": 15000
+          },
+          "lunch": {
+            "name": "Nasi dengan Udang Saus Tiram",
+            "ingredients": ["Nasi putih", "Udang", "Brokoli", "Wortel"],
+            "nutrition": { "calories": 550, "protein": 32, "carbs": 65, "fat": 18 },
+            "cost": 28000
+          },
+          "dinner": {
+            "name": "Dada Ayam Panggang dengan Sayuran",
+            "ingredients": ["Dada ayam", "Bayam", "Tomat", "Paprika"],
+            "nutrition": { "calories": 450, "protein": 35, "carbs": 40, "fat": 16 },
+            "cost": 22000
+          }
+        },
+        {
+          "day": 3,
+          "breakfast": {
+            "name": "Avocado Toast dengan Telur",
+            "ingredients": ["Roti gandum", "Alpukat", "Telur orak-arik", "Tomat"],
+            "nutrition": { "calories": 400, "protein": 18, "carbs": 45, "fat": 18 },
+            "cost": 14000
+          },
+          "lunch": {
+            "name": "Sushi Roll dengan Salmon",
+            "ingredients": ["Nasi", "Salmon", "Alpukat", "Timun"],
+            "nutrition": { "calories": 480, "protein": 28, "carbs": 55, "fat": 15 },
+            "cost": 30000
+          },
+          "dinner": {
+            "name": "Sup Krim Brokoli",
+            "ingredients": ["Brokoli", "Susu", "Kentang", "Bawang putih"],
+            "nutrition": { "calories": 350, "protein": 15, "carbs": 40, "fat": 16 },
+            "cost": 18000
+          }
+        },
+        {
+          "day": 4,
+          "breakfast": {
+            "name": "Overnight Oats dengan Buah",
+            "ingredients": ["Oats", "Susu almond", "Mangga", "Chia seed"],
+            "nutrition": { "calories": 350, "protein": 16, "carbs": 55, "fat": 12 },
+            "cost": 13000
+          },
+          "lunch": {
+            "name": "Quinoa Bowl dengan Ayam",
+            "ingredients": ["Quinoa", "Dada ayam", "Edamame", "Wortel"],
+            "nutrition": { "calories": 520, "protein": 30, "carbs": 55, "fat": 18 },
+            "cost": 26000
+          },
+          "dinner": {
+            "name": "Ikan Kakap Tim",
+            "ingredients": ["Ikan kakap", "Jahe", "Kecap", "Sayuran"],
+            "nutrition": { "calories": 380, "protein": 32, "carbs": 35, "fat": 12 },
+            "cost": 24000
+          }
+        },
+        {
+          "day": 5,
+          "breakfast": {
+            "name": "Pancake dengan Madu",
+            "ingredients": ["Tepung", "Telur", "Susu", "Madu", "Buah"],
+            "nutrition": { "calories": 420, "protein": 16, "carbs": 65, "fat": 14 },
+            "cost": 12000
+          },
+          "lunch": {
+            "name": "Nasi dengan Daging Sapi Lada Hitam",
+            "ingredients": ["Nasi", "Daging sapi", "Lada hitam", "Sayuran"],
+            "nutrition": { "calories": 600, "protein": 38, "carbs": 65, "fat": 22 },
+            "cost": 35000
+          },
+          "dinner": {
+            "name": "Salad Caesar dengan Grilled Chicken",
+            "ingredients": ["Selada", "Dada ayam", "Keju parmesan", "Crouton"],
+            "nutrition": { "calories": 450, "protein": 32, "carbs": 35, "fat": 20 },
+            "cost": 28000
+          }
+        },
+        {
+          "day": 6,
+          "breakfast": {
+            "name": "Yogurt Parfait dengan Granola",
+            "ingredients": ["Yogurt", "Granola", "Buah berry", "Madu"],
+            "nutrition": { "calories": 320, "protein": 14, "carbs": 50, "fat": 10 },
+            "cost": 11000
+          },
+          "lunch": {
+            "name": "Pasta dengan Saus Carbonara",
+            "ingredients": ["Pasta", "Daging asap", "Telur", "Keju"],
+            "nutrition": { "calories": 580, "protein": 25, "carbs": 70, "fat": 22 },
+            "cost": 32000
+          },
+          "dinner": {
+            "name": "Tuna Steak dengan Sayuran",
+            "ingredients": ["Tuna", "Asparagus", "Kentang", "Lemon"],
+            "nutrition": { "calories": 480, "protein": 40, "carbs": 35, "fat": 18 },
+            "cost": 30000
+          }
+        },
+        {
+          "day": 7,
+          "breakfast": {
+            "name": "French Toast dengan Buah",
+            "ingredients": ["Roti", "Telur", "Susu", "Kayu manis", "Buah"],
+            "nutrition": { "calories": 450, "protein": 18, "carbs": 65, "fat": 15 },
+            "cost": 13000
+          },
+          "lunch": {
+            "name": "Nasi dengan Ayam Teriyaki",
+            "ingredients": ["Nasi", "Dada ayam", "Saus teriyaki", "Sayuran"],
+            "nutrition": { "calories": 520, "protein": 32, "carbs": 60, "fat": 16 },
+            "cost": 28000
+          },
+          "dinner": {
+            "name": "Lobster Thermidor",
+            "ingredients": ["Lobster", "Saus krim", "Keju", "Sayuran"],
+            "nutrition": { "calories": 550, "protein": 42, "carbs": 35, "fat": 25 },
+            "cost": 45000
+          }
+        }
+      ]
+    }
+  ]
+}
